@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <string name="app_name">శరవణ మ్యారేజ్ బ్యూరో</string>
+    <string name="app_name">షణ్ముఖ మ్యారేజ్ బ్యూరో</string>
     <string name="no_internet">దయచేసి ఇంటర్నెట్ కనెక్షన్‌ను ప్రారంభించండి</string>
     <string name="full_name">పూర్తి పేరు</string>
     <string name="mobile_number">మొబైల్ నంబర్</string>
@@ -153,5 +153,15 @@
     <string name="in_active">ఇన్‌యాక్టివ్</string>
     <string name="edit">సవరించండి</string>
     <string name="enquiry_form">విచారణ ఫారమ్</string>
+
+    <string name="shanmukha">షణ్ముఖ</string>
+    <string name="marriage_bureau">మ్యారేజ్ బ్యూరో</string>
+    <string name="find_your_life_partner">నమ్మకమైన కుటుంబాలతో మీ జీవిత భాగస్వామిని కనుగొనండి</string>
+    <string name="verified_profiles">ధృవీకరించబడిన ప్రొఫైళ్లు</string>
+    <string name="admin_support">అడ్మిన్ సహాయం</string>
+    <string name="safe_secure">సురక్షితం &amp; భద్రత</string>
+    <string name="number_one_app">గుంటూరులో నంబర్ 1 నమ్మకమైన మ్యారేజ్ బ్యూరో</string>
+    <string name="get_started">ప్రారంభించండి</string>
+    <string name="already_have_account">ఇప్పటికే మీకు ఖాతా ఉందా?</string>
 
 </resources>

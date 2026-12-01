@@ -129,9 +129,9 @@ fun AppLogo(compact: Boolean = false) {
 
         }
         if (!compact) {
-            Text("Saravana Bhava", color = Maroon, fontWeight = FontWeight.Bold, fontSize = 28.sp)
+            Text(stringResource(id = R.string.shanmukha), color = Maroon, fontWeight = FontWeight.Bold, fontSize = 28.sp)
             Text(
-                "Marriage Bureau",
+                stringResource(id = R.string.marriage_bureau),
                 color = Maroon,
                 fontWeight = FontWeight.SemiBold,
                 fontSize = 28.sp

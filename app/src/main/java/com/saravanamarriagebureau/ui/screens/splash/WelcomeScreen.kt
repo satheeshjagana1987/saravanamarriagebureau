@@ -23,10 +23,12 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.saravanamarriagebureau.R
 import com.saravanamarriagebureau.ui.components.AppLogo
 import com.saravanamarriagebureau.ui.components.PrimaryButton
 import com.saravanamarriagebureau.ui.theme.Black
@@ -51,14 +53,14 @@ fun WelcomeScreen(
         AppLogo()
         Spacer(Modifier.height(30.dp))
         Text(
-            "Find Your Life Partner with Trusted Families",
+            stringResource(id = R.string.find_your_life_partner),
             style = MaterialTheme.typography.headlineSmall,
             fontWeight = FontWeight.SemiBold,
             color = TextPrimary,
             fontSize = 16.sp
         )
         Spacer(Modifier.height(28.dp))
-        listOf("Verified Profiles", "Family Videos", "Admin Support", "Safe & Secure").forEach {
+        listOf(stringResource(id = R.string.verified_profiles), stringResource(id = R.string.admin_support), stringResource(id = R.string.safe_secure)).forEach {
             Card(
                 Modifier
                     .fillMaxWidth()
@@ -88,7 +90,7 @@ fun WelcomeScreen(
         }
         Spacer(Modifier.weight(1f))
         Text(
-            "Guntur No.1 Trusted Marriage Bureau",
+            stringResource(id = R.string.number_one_app),
             style = MaterialTheme.typography.headlineSmall,
             fontWeight = FontWeight.SemiBold,
             color = Success,
@@ -97,12 +99,12 @@ fun WelcomeScreen(
 
         Spacer(Modifier.height(20.dp))
 
-        PrimaryButton("Get Started", onGetStarted)
+        PrimaryButton(stringResource(id = R.string.get_started), onGetStarted)
 
         Row(verticalAlignment = Alignment.CenterVertically) {
 
             Text(
-                "Already have an account?",
+                stringResource(id = R.string.already_have_account),
                 fontWeight = FontWeight.Normal,
                 color = Black,
                 fontSize = 14.sp,
@@ -111,7 +113,7 @@ fun WelcomeScreen(
 
             TextButton(onClick = onLogin) {
                 Text(
-                    text = "Login",
+                    text = stringResource(id = R.string.login),
                     color = Maroon,
                     fontSize = 16.sp,
                     fontWeight = FontWeight.Bold,

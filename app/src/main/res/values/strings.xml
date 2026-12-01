@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">SaravanaMarriageBureau</string>
+    <string name="app_name">ShanmukhaMarriageBureau</string>
     <string name="no_internet">Please enable network connection</string>
     <string name="full_name">Full Name</string>
     <string name="mobile_number">Mobile Number</string>
@@ -143,7 +143,6 @@
     <string name="interest_details">Interest Details</string>
     <string name="match_approve">Match Approve</string>
     <string name="match_reject">Match Reject</string>
-
     <string name="sender">Sender</string>
     <string name="receiver">Receiver</string>
     <string name="add_membership_plan">Add Membership Plan</string>
@@ -151,4 +150,14 @@
     <string name="in_active">InActive</string>
     <string name="edit">Edit</string>
     <string name="enquiry_form">Enquiry Form</string>
+
+    <string name="shanmukha">Shanmukha</string>
+    <string name="marriage_bureau">Marriage Bureau</string>
+    <string name="find_your_life_partner">Find Your Life Partner with Trusted Families</string>
+    <string name="verified_profiles">Verified Profiles</string>
+    <string name="admin_support">Admin Support</string>
+    <string name="safe_secure">Safe &amp; Secure</string>
+    <string name="number_one_app">Guntur No.1 Trusted Marriage Bureau</string>
+    <string name="get_started">Get Started</string>
+    <string name="already_have_account">Already have an account?</string>
 </resources>
