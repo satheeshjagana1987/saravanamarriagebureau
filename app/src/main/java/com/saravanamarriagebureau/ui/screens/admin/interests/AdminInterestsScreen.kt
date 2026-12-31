@@ -101,6 +101,8 @@ fun AdminInterestsScreen(
 
     LaunchedEffect(Unit) {
         viewModel.getAdminPendingInterests()
+        viewModel.getAdminAcceptedInterests()
+        viewModel.getAdminRejectedInterests()
     }
 
     LoadingDialog(isLoading = isLoading)
@@ -134,7 +136,7 @@ fun AdminInterestsScreen(
         when (val state = uiStateAdminAcceptedInterests) {
 
             is AdminInterestsUIState.Loading -> {
-                isLoading = true
+//                isLoading = true
             }
 
             is AdminInterestsUIState.Success -> {
@@ -167,7 +169,7 @@ fun AdminInterestsScreen(
         when (val state = uiStateAdminRejectedInterests) {
 
             is AdminInterestsUIState.Loading -> {
-                isLoading = true
+//                isLoading = true
             }
 
             is AdminInterestsUIState.Success -> {

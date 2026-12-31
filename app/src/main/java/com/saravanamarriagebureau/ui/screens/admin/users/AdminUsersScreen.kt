@@ -136,6 +136,9 @@ fun AdminUsersScreen(
 
     LaunchedEffect(Unit) {
         viewModel.getAdminPendingUsers()
+        viewModel.getAdminApprovedUsers()
+        viewModel.getAdminRejectedUsers()
+        viewModel.getAdminBlockedUsers()
     }
 
     LoadingDialog(isLoading = isLoading)
@@ -171,7 +174,7 @@ fun AdminUsersScreen(
         when (val state = uiStateApproved) {
 
             is AdminUsersUIState.Loading -> {
-                isLoading = true
+//                isLoading = true
             }
 
             is AdminUsersUIState.Success -> {
@@ -197,7 +200,7 @@ fun AdminUsersScreen(
         when (val state = uiStateRejected) {
 
             is AdminUsersUIState.Loading -> {
-                isLoading = true
+//                isLoading = true
             }
 
             is AdminUsersUIState.Success -> {
@@ -222,7 +225,7 @@ fun AdminUsersScreen(
         when (val state = uiStateBlocked) {
 
             is AdminUsersUIState.Loading -> {
-                isLoading = true
+//                isLoading = true
             }
 
             is AdminUsersUIState.Success -> {

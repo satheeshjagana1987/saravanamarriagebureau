@@ -92,6 +92,7 @@ fun InterestsScreen(
 
     LaunchedEffect(Unit) {
         viewModel.getReceivedInterests()
+        viewModel.getSentInterests()
     }
 
     LaunchedEffect(uiStateDeleteInterest) {
@@ -239,7 +240,7 @@ fun InterestsScreen(
             when (val state = uiStateSentInterest) {
 
                 is UserInterestsUIState.Loading -> {
-                    isLoading = true
+//                    isLoading = true
                 }
 
                 is UserInterestsUIState.Success -> {

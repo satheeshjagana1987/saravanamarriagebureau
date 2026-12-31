@@ -108,6 +108,8 @@ fun MatchesScreen(
 
     LaunchedEffect(Unit) {
         viewModel.getTodayMatches()
+        viewModel.getPastMatches()
+        viewModel.getRecommendedMatches()
     }
 
     LoadingDialog(isLoading = isLoading)
@@ -140,7 +142,7 @@ fun MatchesScreen(
         when (val state = uiStatePast) {
 
             is MatchesUiState.Loading -> {
-                isLoading = true
+//                isLoading = true
             }
 
             is MatchesUiState.Success -> {
@@ -163,7 +165,7 @@ fun MatchesScreen(
         when (val state = uiStateRecommended) {
 
             is MatchesUiState.Loading -> {
-                isLoading = true
+//                isLoading = true
             }
 
             is MatchesUiState.Success -> {
